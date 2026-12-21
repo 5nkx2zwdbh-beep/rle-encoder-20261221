@@ -12,6 +12,7 @@ a str loop, itertools.groupby (sum and len forms) and a regex
 finditer in local timing, and it imports nothing beyond os, so
 interpreter start stays lean. The line end (LF, CRLF or none) is
 stripped before encoding so it is never counted as a run.
+Revised once by hand: bytearray sink over a list of strings.
 """
 import os
 
